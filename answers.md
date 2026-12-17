@@ -1,8 +1,8 @@
-# Lab L4 · answers.md (TH)
+﻿# Lab L4 · answers.md (TH)
 
 ชื่อ-สกุล: ไชยภัทร อ่อนวันนา
 รหัสนักศึกษา: 67103150
-ลิงก์ repo: https://github.com/Gamechaiphat/lab04_navigation
+ลิงก์ repo: https://github.com/Gamechaiphat/lab04-navigation
 
 ## ตาราง story → หน้าจอ → route
 
