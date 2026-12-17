@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-// TODO(Step 4): Add `import '../models/task.dart';`
+import '../models/task.dart';
 
 /// S2: type a title, press Enter, pop a new Task back to Home.
 /// It never touches Home's list: it only returns a result.
@@ -9,12 +9,21 @@ class AddScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // TODO(Step 4): Return a Scaffold with
-    //   appBar: AppBar(title: const Text('Add · [ID]'))  (its back arrow
-    //   pops with no value: null; put your student ID in place of [ID])
-    //   body: TextField(onSubmitted: (text) { ... })
-    // In onSubmitted: final t = text.trim(); if t.isEmpty, return (stay on
-    // this screen); otherwise Navigator.pop(context, Task(t)).
-    return const Placeholder();
+    return Scaffold(
+      // The back arrow pops with no value: null.
+      appBar: AppBar(title: const Text('Add · 67103150')),
+      body: Padding(
+        padding: const EdgeInsets.all(16),
+        child: TextField(
+          autofocus: true,
+          decoration: const InputDecoration(labelText: 'Task title'),
+          onSubmitted: (text) {
+            final t = text.trim();
+            if (t.isEmpty) return; // stay here
+            Navigator.pop(context, Task(t));
+          },
+        ),
+      ),
+    );
   }
 }
